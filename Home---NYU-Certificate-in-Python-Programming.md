@@ -1,11 +1,13 @@
-Course 1
+# NYU Certificate in Python Programming
+
+## Course 1
 An introduction into the world of coding from the ground up. Begin by learning to think in the way that computers operate and programs think and to work your way up to writing actual functioning Python code. Learn how to write, read, and debug code. Work with variables, discover how functions, methods and operators work with different data types, and learn how to work with loops. Learn procedural Python. Apply debugging techniques including understanding error message types, statement insertion and the python debugger. Mastery of the concepts in this course provides a firm foundation for further study in any language.
 
-Course 2
+## Course 2
 A complete introduction to Python at an intermediate level, covering the core library and techniques for writing elegant, efficient, and tested Python code. Learn file and data I/O using JSON, CSV and other formats. Learn the Object-Oriented and Functional Programming paradigms and how to design Python classes using commonly used design patterns. Collaborate in teams using the git repository, the GitHub public repository website, and code review. Ensure code quality with unit testing. Fundamental web back-end programming will be covered, including micro services architecture and full web application development with Python Flask, delivered at an introductory capacity.
 
-Course 3
+## Course 3
 Extend your knowledge and mastery of Python into specific programming domains such as advanced object-oriented techniques, aspect oriented programming, closures, and RESTful (\& GraphQL) web back-end programming. This course completes your training as a Python developer with an exploration of data storage and manipulation using NoSQL (MongoDB) for web-scalable applications.  In your development of web services, you will use basic front-end interfaces along with server-side web APIs. If time permits we shall explore AWS-powered web services. Basic Bootstrap web front-end development will be covered in an introductory capacity.  A foundation in database querying and data storage design is also covered.  This course provides you with the exposure to popular applications of Python as well as useful tools that can be applied to many common programming situations.  There is also the opportunity for self-study in another Python programming domain of the student's choosing, at the discretion of the program advisor. We shall start with a review of topics covered in the first two courses as primers.
 
-Course 4
+## Course 4
 In this capstone course, students will work collaboratively within teams (2 to 3 in size) to create an original Python-based application in web programming, data science, or other chosen business-applicable compsci domain. Students will apply concepts from the previous three Python courses to gain real-world experience writing Python code to solve problems. Capstone project ideas may be sourced from course-affiliated companies, instructors from any of the Python courses, or from the students themselves, with approval from program advisor. Final project presentations will be reviewed by professionals in the industry who will evaluate based on quality and accepted design principles.
